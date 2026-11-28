@@ -1,0 +1,19 @@
+---
+const links = [{label:'Research',href:'#research'},{label:'People',href:'#people'},{label:'Publications',href:'#publications'},{label:'Resources',href:'#resources'},{label:'News',href:'#news'},{label:'Contact',href:'#contact'}];
+---
+<header class="nav-wrap">
+  <nav class="nav container">
+    <a href="#" class="brand"><img src={`${import.meta.env.BASE_URL}logo.svg`} alt="VIVOSILICO" /></a>
+    <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links">
+      {links.map(l => <a href={l.href}>{l.label}</a>)}
+      <a class="nav-cta" href="#join">Join the group <span>↗</span></a>
+    </div>
+  </nav>
+</header>
+<script>
+const btn=document.querySelector('.menu-btn');
+const links=document.querySelector('.nav-links');
+btn?.addEventListener('click',()=>{const open=links?.classList.toggle('open');btn.setAttribute('aria-expanded',String(Boolean(open)));});
+links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>

@@ -1,0 +1,1 @@
+export default { content: ['./src/**/*.{astro,html,js,jsx,ts,tsx,md,mdx}'], theme: { extend: { colors: { ink:'#07182b', navy:'#0b1f3a', teal:'#10b981', sky:'#0ea5e9', lime:'#84cc16' } } }, plugins: [] };
